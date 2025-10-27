@@ -1,0 +1,10 @@
+27Oct25:
+--------
+Apache tomcat: apache-tomcat-10.0.11
+Maven: apache-maven-3.8.8
+Java : 21
+Dataset: csv file imported into Db
+pgAdmin4: 17
+Local PostgreSQL(not used): 12.11
+Postgresql hosted on Tigerdata
+OpenAI for Similarity search
